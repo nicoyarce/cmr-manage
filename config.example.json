@@ -1,0 +1,18 @@
+{
+    "credenciales": {
+        "rut": "12.345.678-9",
+        "clave": "TuClaveSegura"
+    },
+    "toshl": {
+        "api_token": "tu_token_de_toshl_aqui",
+        "auto_enviar": false
+    },
+    "configuracion": {
+        "meses_por_defecto": 6,
+        "timeout_descarga": 30,
+        "pausas_stealth": {
+            "min": 15,
+            "max": 30
+        }
+    }
+}

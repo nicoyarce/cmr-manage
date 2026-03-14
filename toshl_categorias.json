@@ -1,0 +1,372 @@
+[
+  {
+    "id": "71402061",
+    "name": "Mascota",
+    "name_override": false,
+    "modified": "2023-11-19 14:46:19.577",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 1,
+      "tags_used_with_category": 1,
+      "tags": 1,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "71359660",
+    "name": "Viaje",
+    "name_override": false,
+    "modified": "2023-11-09 18:14:54.131",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 0,
+      "tags_used_with_category": 0,
+      "tags": 0,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "71356841",
+    "name": "Suscripciones",
+    "name_override": false,
+    "modified": "2023-11-09 00:54:09.291",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 3,
+      "tags_used_with_category": 1,
+      "tags": 0,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "70314625",
+    "name": "Ahorro",
+    "name_override": false,
+    "modified": "2023-04-15 21:33:28.878",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 22,
+      "tags_used_with_category": 0,
+      "tags": 0,
+      "budgets": 1
+    }
+  },
+  {
+    "id": "reconciliation",
+    "name": "Conciliación",
+    "name_override": false,
+    "modified": "2023-04-15 03:23:38.371",
+    "type": "system",
+    "deleted": false,
+    "counts": {
+      "entries": 3,
+      "tags_used_with_category": 0,
+      "tags": 0,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "70310840",
+    "name": "Transferencia",
+    "name_override": false,
+    "modified": "2023-04-15 02:57:17.786",
+    "type": "income",
+    "deleted": false,
+    "counts": {
+      "entries": 0,
+      "tags_used_with_category": 0,
+      "tags": 0,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "70310839",
+    "name": "Transferencia",
+    "name_override": false,
+    "modified": "2023-04-15 02:57:17.779",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 1,
+      "tags_used_with_category": 0,
+      "tags": 0,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "unsorted",
+    "name": "sin categoría",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.894",
+    "type": "system",
+    "deleted": false,
+    "counts": {
+      "entries": 484,
+      "income_entries": 95,
+      "expense_entries": 389,
+      "tags_used_with_category": 0,
+      "income_tags_used_with_category": 0,
+      "expense_tags_used_with_category": 0,
+      "tags": 0,
+      "income_tags": 0,
+      "expense_tags": 0,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423597",
+    "name": "Otros",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.890",
+    "type": "income",
+    "deleted": false,
+    "counts": {
+      "entries": 0,
+      "tags_used_with_category": 0,
+      "tags": 0,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423596",
+    "name": "Préstamos",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.889",
+    "type": "income",
+    "deleted": false,
+    "counts": {
+      "entries": 0,
+      "tags_used_with_category": 0,
+      "tags": 0,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423594",
+    "name": "Reembolsos",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.888",
+    "type": "income",
+    "deleted": false,
+    "counts": {
+      "entries": 1,
+      "tags_used_with_category": 0,
+      "tags": 0,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423595",
+    "name": "Becas",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.888",
+    "type": "income",
+    "deleted": false,
+    "counts": {
+      "entries": 0,
+      "tags_used_with_category": 0,
+      "tags": 0,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423593",
+    "name": "Salario",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.886",
+    "type": "income",
+    "deleted": false,
+    "counts": {
+      "entries": 5,
+      "tags_used_with_category": 0,
+      "tags": 0,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423592",
+    "name": "Otros",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.885",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 0,
+      "tags_used_with_category": 0,
+      "tags": 0,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423591",
+    "name": "Impuestos",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.883",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 0,
+      "tags_used_with_category": 0,
+      "tags": 2,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423590",
+    "name": "Préstamos",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.879",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 6,
+      "tags_used_with_category": 1,
+      "tags": 5,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423589",
+    "name": "Donativo",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.877",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 0,
+      "tags_used_with_category": 0,
+      "tags": 0,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423588",
+    "name": "Regalos",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.875",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 4,
+      "tags_used_with_category": 3,
+      "tags": 1,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423587",
+    "name": "Educación",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.873",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 0,
+      "tags_used_with_category": 0,
+      "tags": 1,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423586",
+    "name": "Deportes",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.870",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 0,
+      "tags_used_with_category": 0,
+      "tags": 3,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423585",
+    "name": "Ocio",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.860",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 16,
+      "tags_used_with_category": 5,
+      "tags": 14,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423584",
+    "name": "Transporte",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.849",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 10,
+      "tags_used_with_category": 4,
+      "tags": 14,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423583",
+    "name": "Salud y Cuidado Personal",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.846",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 4,
+      "tags_used_with_category": 2,
+      "tags": 4,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423582",
+    "name": "Hogar y Utilidades",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.833",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 11,
+      "tags_used_with_category": 4,
+      "tags": 12,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423581",
+    "name": "Ropa y Calzado",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.825",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 0,
+      "tags_used_with_category": 0,
+      "tags": 3,
+      "budgets": 0
+    }
+  },
+  {
+    "id": "68423580",
+    "name": "Comida y Bebidas",
+    "name_override": false,
+    "modified": "2022-05-15 00:11:20.816",
+    "type": "expense",
+    "deleted": false,
+    "counts": {
+      "entries": 28,
+      "tags_used_with_category": 6,
+      "tags": 7,
+      "budgets": 0
+    }
+  }
+]

@@ -1,0 +1,28 @@
+# Requisitos para Banco Falabella Scrapper
+# =========================================
+
+# Framework Web
+nicegui>=3.0.0
+
+# Procesamiento de datos
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Web scraping
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# Base de datos
+# sqlite3 ya viene incluido en Python estándar, no requiere instalación
+
+# Encriptación
+cryptography>=41.0.0
+
+# API requests
+requests>=2.31.0
+
+# Para crear ejecutable
+pyinstaller>=6.0.0
+
+# Utilidades
+python-dotenv>=1.0.0

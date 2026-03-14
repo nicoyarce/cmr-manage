@@ -1,0 +1,99 @@
+# Archivos de configuración con credenciales
+config.json
+credentials.json
+
+# Logs
+*.log
+descargador.log
+procesar_excel.log
+
+# Base de datos SQLite
+*.db
+*.sqlite
+*.sqlite3
+transacciones_falabella.db
+
+# Carpetas de descargas
+movimientos_facturados_*/
+movimientos_stealth_*/
+ultimos_movimientos_*/
+
+# Archivos Excel descargados
+*.xlsx
+*.xls
+~$*.xlsx
+~$*.xls
+*.tmp
+
+# Archivos de patrones aprendidos (pueden contener info personal)
+patrones_aprendidos.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.AppleDouble
+.LSOverride
+
+# Selenium/WebDriver
+geckodriver.log
+chromedriver.exe
+chromedriver
+
+# Archivos compilados/ejecutables
+*.exe
+*.exe~
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Environments
+.env
+.env.local
